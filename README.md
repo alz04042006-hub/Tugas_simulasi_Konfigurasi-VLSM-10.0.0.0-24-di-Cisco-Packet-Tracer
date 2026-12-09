@@ -1,0 +1,1 @@
+# Tugas_simulasi_Konfigurasi-VLSM-10.0.0.0-24-di-Cisco-Packet-Tracer
